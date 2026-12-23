@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+data/raw/*.csv
+data/raw/*.hdr
+data/rents.db
