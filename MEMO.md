@@ -11,12 +11,13 @@ Eduardo Vázquez Rex, December 2026
 | Check | Result |
 |---|---|
 | Main test | +2.7% (range -0.2% to +5.7%) |
+| Only the 7 cities closest to Manhattan | +2.8% (range +0.7% to +5.0%) |
 | Allowing for the trend before the law | +2.2% (range -2.4% to +7.1%) |
 | Weighted mix of large U.S. cities | +1.7%, no more than this check showed before there was a law |
 | Seven fake start dates before the law | -3.7% to +0.2% |
 | Leaving out any one nearby city | +2.6% to +2.9% |
 
-**Why I stop short of "yes".** New York was already speeding up against its neighbors before the law. The gap in yearly growth was also still about 2 points in fall 2026. If landlords had simply added the fee once, that gap should have faded after a year. Something else, such as the housing shortage, may be pushing rents up, or landlords may be passing the fee on slowly. This second point was noticed after seeing the results.
+**Why I stop short of "yes".** One comparison, the 7 closest cities, does exclude zero. But "yes" also needed the big-city check to agree, and it did not. New York was already speeding up against its neighbors before the law. The gap in yearly growth was also still about 2 points in fall 2026. If landlords had simply added the fee once, that gap should have faded after a year. Something else, such as the housing shortage, may be pushing rents up, or landlords may be passing the fee on slowly. This second point was noticed after seeing the results.
 
 **What the data does rule out.** If the nearby cities are a fair comparison, an average rise much above 5.7%. If every landlord had added one month's rent to a one-year lease, rents would have jumped 8.3%.
 
