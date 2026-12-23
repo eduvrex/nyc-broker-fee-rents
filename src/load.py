@@ -3,7 +3,7 @@
 With blind=True every rent after May 2025 is dropped before it reaches the database,
 so the whole study can be tested without seeing a result.
 """
-import csv, gzip, hashlib, io, sqlite3
+import csv, gzip, hashlib, io, math, sqlite3
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -34,6 +34,8 @@ def query(con, name):
 def build(blind):
     DB.unlink(missing_ok=True)
     con = sqlite3.connect(DB)
+    con.create_function("LN", 1, math.log)     # some Python builds ship SQLite without these two
+    con.create_function("SQRT", 1, math.sqrt)
     run_sql(con, "01_tables.sql")
     for level, name in FILES.items():
         regions, rents = [], []

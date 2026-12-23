@@ -2,7 +2,7 @@
 -- and the gap between them. Comparing with the same month a year earlier removes the seasons.
 WITH growth AS (
     SELECT g.group_name, now.month, now.region_id,
-           100 * (LN(now.rent) - LN(ago.rent)) AS yearly_growth
+           100 * (now.rent / ago.rent - 1) AS yearly_growth
     FROM groups g
     JOIN rents now ON now.region_id = g.region_id
     JOIN rents ago ON ago.region_id = now.region_id

@@ -13,6 +13,17 @@
   "low": -0.21624019266254635,
   "high": 5.530206393609893
  },
+ "main_percent": {
+  "effect": 2.6925956029205222,
+  "low": -0.21600656198941248,
+  "high": 5.685980569783289
+ },
+ "main_dollars": {
+  "effect": 99.03286347583753,
+  "low": -8.176235636570254,
+  "high": 203.20543774489443
+ },
+ "nyc_average_rent_after": 3777.003048394124,
  "trend_adjusted": {
   "test": "main",
   "version": "trend_adjusted",

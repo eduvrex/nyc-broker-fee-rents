@@ -104,4 +104,7 @@ For scale: a fee of one month's rent, fully added to a one-year lease, would rai
 
 Any change made after this point is listed here with its date and reason.
 
-None so far.
+Both entries were made on December 22, 2026, after the first full run. Neither changes the test, the comparison group or the decision rule.
+
+- **Correction.** The comparison group section says yearly rent growth from May 2024 to May 2025 was 3.4% to 4.4% in New York and 3.2% to 4.4% nearby. Those figures came from looking at every third month. Using every month, it was 3.1% to 4.5% in both. The point stands: the two moved alike in that year.
+- **Units.** The plan's effects are in log points. The memo turns them into ordinary percentages (for example, 2.66 points is 2.7%).

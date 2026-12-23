@@ -94,6 +94,11 @@ def synthetic(con, fit_start, law):
             "gap": dict(zip(months, gap.tolist())), "fakes": fakes}
 
 
+def percent(points):
+    """Log points to percent: 2.66 points is a 2.70% rise."""
+    return 100 * (np.exp(points / 100) - 1)
+
+
 BIG_CITY_BAR = 1.9  # largest result the big-city check gave on fake dates before the law
 
 

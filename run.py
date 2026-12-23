@@ -7,6 +7,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 import analyze
+import chart
 import load
 
 OUT = Path(__file__).resolve().parent / "output"
@@ -44,9 +45,15 @@ def main(blind):
     main_test = pick(did, "main")
     trend = pick(did, "main", version="trend_adjusted")
     mix = analyze.synthetic(con, "2022-06", LAW)
+    after = con.execute("SELECT AVG(rent) FROM rents JOIN groups USING (region_id) JOIN windows ON test = 'main' "
+                        "WHERE group_name = 'nyc' AND month BETWEEN post_start AND post_end").fetchone()[0]
+    in_percent = {k: analyze.percent(main_test[k]) for k in ("effect", "low", "high")}
     results = {
         "verdict": analyze.verdict(main_test, trend, mix),
         "main": main_test,
+        "main_percent": in_percent,
+        "main_dollars": {k: after - after / (1 + v / 100) for k, v in in_percent.items()},
+        "nyc_average_rent_after": after,
         "trend_adjusted": trend,
         "nearby_placebo": analyze.placebo_rank(con, "main"),
         "leave_one_out": analyze.leave_one_out(con, "main"),
@@ -64,6 +71,8 @@ def main(blind):
     for sql, name in (("03_coverage.sql", "coverage.csv"), ("06_monthly_gap.sql", "monthly_gap.csv"),
                       ("07_boroughs.sql", "boroughs.csv"), ("08_tableau.sql", "tableau_rents.csv")):
         write_csv(name, *load.query(con, sql))
+
+    chart.draw()
 
     print("Answer by the rule in PLAN.md:", results["verdict"])
     for r in did:
