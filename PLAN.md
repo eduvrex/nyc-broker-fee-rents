@@ -41,7 +41,7 @@ Why this group:
 
 It has two weaknesses. First, the match was worse earlier. In November 2023 New York rents were growing 2.9% a year and the nearby cities 5.0%, and by early 2025 New York was slightly ahead. If New York was already speeding up compared with its neighbors, that could look like an effect of the law, so a trend-adjusted check is part of the rule below. Second, renters can move between New York and Jersey City. If the law pushed people across the river, rents there would rise too, and this comparison would understate the effect.
 
-**Second group: large U.S. cities.** The 58 largest cities in Zillow's ranking apart from New York and Boston. They are too far away for renters to switch, so they cover the weakness above. They grew more slowly than New York before the law, so a plain average would be unfair. Instead a weighted mix of them is built to match New York's path from June 2022 to May 2025 (the "synthetic control" method).
+**Second group: large U.S. cities.** The 58 largest cities in Zillow's ranking apart from New York and Boston. They are too far away for renters to switch, so they cover the second weakness above. They grew more slowly than New York before the law, so a plain average would be unfair. Instead a weighted mix of them is built to match New York's path from June 2022 to May 2025 (the "synthetic control" method). On two fake start dates before the law, December 2023 and March 2024, this check still gave +1.7 and +1.9 points. It leans upward for New York, so a result of that size is not evidence about the law.
 
 **Left out: Boston.** Massachusetts brought in its own broker fee law on August 1, 2025, so Boston was also treated.
 
@@ -75,7 +75,7 @@ A 2% rise is used as the smallest one that matters. In May 2025 that was about $
 
 | Answer | Rule |
 |---|---|
-| **Yes** | The main 95% range is entirely above zero, **and** the trend-adjusted estimate is positive, **and** the big-city check is positive and larger than at least 90% of its placebo results |
+| **Yes** | The main 95% range is entirely above zero, **and** the trend-adjusted estimate is positive, **and** the big-city check is above +1.9 points and larger than at least 90% of its placebo results |
 | **Yes, but small** | As above, and the main range is also entirely below 2% |
 | **No meaningful rise** | The main 95% range is entirely below 2% and includes zero or is below it |
 | **Can't tell** | Anything else, including the checks disagreeing |
@@ -91,7 +91,7 @@ For scale: a fee of one month's rent, fully added to a one-year lease, would rai
 3. **Fake start dates:** the seven in the table above. They avoid the 2020 to 2022 pandemic swing as far as the data allows and end before the law.
 4. **Other comparison groups:** without Jersey City and Hoboken (both banned rent-setting software in mid-2025, which could lower their rents); only the cities closest to Manhattan (Jersey City, Hoboken, Union City, West New York, North Bergen, Fort Lee and Bayonne); the large cities as a plain average; dropping each nearby city in turn.
 5. **Earlier baseline:** December 2023 to November 2024, in case landlords raised rents after the Council vote and before the ban.
-6. **Longer window after the law:** September 2025 to November 2026.
+6. **Later window after the law:** December 2025 to November 2026, the last twelve months in the data.
 7. **ZIP codes by borough:** Manhattan, Brooklyn, Queens and the Bronx against nearby ZIP codes. Descriptive only; it does not change the answer.
 
 ## Known limits

@@ -3,3 +3,4 @@ __pycache__/
 data/raw/*.csv
 data/raw/*.hdr
 data/rents.db
+data/test.db
