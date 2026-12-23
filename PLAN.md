@@ -2,7 +2,7 @@
 
 Written before looking at any rent figure dated after May 2025. The git history shows this file was committed before any result.
 
-**Status: draft. The comparison group is waiting for Eduardo's confirmation.**
+**Status: final. Eduardo confirmed the comparison group on December 22, 2026, before the full run was switched on.** He chose it over two alternatives: only the 7 nearby cities closest to Manhattan, or the 58 large U.S. cities as the main group.
 
 ## The question
 
@@ -27,9 +27,9 @@ Zillow smooths the index with a three-month moving average. The September 2025 f
 
 New York City is covered in every month used here. At ZIP level, 109 of the 152 New York City ZIP codes in the file have a complete record since June 2023, but coverage is uneven: 42 in Manhattan, 32 in Brooklyn, 21 in Queens, 10 in the Bronx and 4 on Staten Island.
 
-## Comparison group (the choice to confirm)
+## Comparison group
 
-**Proposed main group: 18 nearby cities.** The rule: every place in Zillow's New York metro area outside the five boroughs that has an unbroken rent record since January 2018, except East Hampton and Southampton, which are summer vacation markets.
+**Main group: 18 nearby cities.** The rule: every place in Zillow's New York metro area outside the five boroughs that has an unbroken rent record since January 2018, except East Hampton and Southampton, which are summer vacation markets.
 
 Newark, Jersey City, Yonkers, Edison, New Rochelle, East Orange, Union City, North Bergen, Hoboken, Bayonne, West New York, Bloomfield, East Brunswick, Morristown, Hackensack, Montclair, Fort Lee and Long Beach.
 
