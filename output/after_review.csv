@@ -1,0 +1,28 @@
+check,case,effect,low,high,p_value,rank,units
+gap_slope_points_a_year,6 months before the law,3.7308,-8.6613,16.1228,,,
+level_trend_continued,6 months before the law,-1.9865,-15.0612,13.1009,,,
+growth_trend_continued,6 months before the law,2.7818,-8.6086,15.5919,,,
+gap_slope_points_a_year,12 months before the law,-1.1281,-6.3735,4.1173,,,
+level_trend_continued,12 months before the law,4.1509,-1.8057,10.4688,,,
+growth_trend_continued,12 months before the law,0.4188,-6.6057,7.9718,,,
+gap_slope_points_a_year,18 months before the law,0.8775,-1.6116,3.3666,,,
+level_trend_continued,18 months before the law,1.5724,-2.4015,5.708,,,
+growth_trend_continued,18 months before the law,-0.6329,-7.775,7.0624,,,
+gap_slope_points_a_year,24 months before the law,-0.15,-2.7983,2.4982,,,
+level_trend_continued,24 months before the law,2.8853,-1.6464,7.6259,,,
+growth_trend_continued,24 months before the law,-0.4174,-6.857,6.4673,,,
+gap_slope_points_a_year,30 months before the law,-0.2046,-2.5929,2.1837,,,
+level_trend_continued,30 months before the law,2.9556,-1.3548,7.4543,,,
+growth_trend_continued,30 months before the law,0.7081,-5.1288,6.9041,,,
+gap_slope_points_a_year,36 months before the law,-0.8625,-3.1732,1.4481,,,
+level_trend_continued,36 months before the law,3.8058,-0.6525,8.4641,,,
+growth_trend_continued,36 months before the law,4.658,-1.7601,11.4955,,,
+before_window_ends_oct_2024,plain,3.1264,-0.1758,6.5378,,,
+before_window_ends_oct_2024,trend_adjusted,4.787,-1.9369,11.972,,,
+placebo_rank,18 nearby cities,2.6926,,,0.1053,2,19
+placebo_rank,18 nearby and 58 large cities,2.6926,,,0.3506,27,77
+placebo_rank,big-city mix,1.6598,,,0.2712,16,59
+fee_fully_passed_through,25%,2.0833,,,,,
+fee_fully_passed_through,33%,2.7778,,,,,
+fee_fully_passed_through,50%,4.1667,,,,,
+fee_fully_passed_through,100%,8.3333,,,,,

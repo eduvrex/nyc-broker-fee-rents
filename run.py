@@ -6,6 +6,7 @@ import csv, json, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
+import after_review
 import analyze
 import chart
 import load
@@ -73,6 +74,7 @@ def main(blind):
         write_csv(name, *load.query(con, sql))
 
     chart.draw()
+    after_review.write(con)
 
     print("Answer by the rule in PLAN.md:", results["verdict"])
     for r in did:
