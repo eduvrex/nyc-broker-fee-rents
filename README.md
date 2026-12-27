@@ -84,7 +84,7 @@ Zillow revises past months when it updates its files, so the exact version used 
 | `sql/04_changes.sql`, `sql/05_did.sql` | The before-and-after changes and the main test |
 | `sql/06_monthly_gap.sql` | Yearly growth by month, used in the chart |
 | `sql/07_boroughs.sql` | ZIP codes by borough |
-| `sql/08_tableau.sql` | The table for Tableau; steps are in [TABLEAU.md](TABLEAU.md) |
+| `sql/08_tableau.sql` | One flat table of every place and month, for a dashboard |
 | `src/analyze.py` | 95% ranges, placebo tests, the big-city mix and the decision rule |
 | `src/after_review.py` | The checks added after the outside review |
 
